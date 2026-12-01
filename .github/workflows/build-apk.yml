@@ -21,6 +21,11 @@ jobs:
 
       - uses: subosito/flutter-action@v2
         with:
+          # Pinned: project was created with Flutter 3.47.8 (see .metadata,
+          # Dart 3.13.7, pubspec.lock flutter >=3.47.0). Latest stable
+          # (3.50.1 / Dart 3.14) breaks pub version solving for
+          # riverpod_generator ^3.0.0 vs flutter_test pins.
+          flutter-version: '3.47.8'
           channel: stable
           cache: true
 
